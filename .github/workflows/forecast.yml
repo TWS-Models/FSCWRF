@@ -158,6 +158,7 @@ jobs:
       - name: Run WRF
         env:
           GH_TOKEN: ${{ github.token }}
+          MODELDATA_TOKEN: ${{ secrets.MODELDATA_TOKEN }}
         run: |
           set -euo pipefail
           mkdir -p "output/$CYCLE"
